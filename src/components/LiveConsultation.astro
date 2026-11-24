@@ -2,12 +2,12 @@
 interface Props { lang: 'ko'|'en' }
 const ko=Astro.props.lang==='ko';
 ---
-<button type="button" class="live-consultation" data-chat-open aria-controls="dal-chat-panel" aria-expanded="false" aria-label={ko?'강림 PD 라이브 상담 열기':'Open live consultation with Kangrim PD'}>
- <span class="pd-avatar" aria-hidden="true">PD</span><span><strong>{ko?'강림 PD 라이브 상담':'Chat with Kangrim PD'} <span aria-hidden="true">▢</span></strong><small>{ko?'09–21시 · 부재중 메시지 접수':'09:00–21:00 KST · Leave a message'}</small></span>
+<button type="button" class="live-consultation" data-chat-open aria-controls="dal-chat-panel" aria-expanded="false" aria-label={ko?'DAL Lab 라이브 상담 열기':'Open live consultation with DAL Lab'}>
+ <span class="pd-avatar" aria-hidden="true">PD</span><span><strong>{ko?'DAL Lab 라이브 상담':'Chat with DAL Lab'} <span aria-hidden="true">▢</span></strong><small>{ko?'09–21시 · 부재중 메시지 접수':'09:00–21:00 KST · Leave a message'}</small></span>
 </button>
-<dialog id="dal-chat-panel" class="chat-panel" aria-label={ko?'강림 PD 라이브 상담':'Kangrim PD live consultation'}>
- <header class="chat-panel-head"><div><strong>{ko?'강림 PD와 대화':'Chat with Kangrim PD'}</strong><small>{ko?'NFN · 오전 9시~오후 9시 (한국 시간)':'NFN · 09:00–21:00 KST'}</small></div><button type="button" data-chat-close aria-label={ko?'상담창 접기':'Minimize consultation'} title={ko?'접어도 대화는 유지됩니다':'Your conversation is kept'}>−</button></header>
- <div class="chat-frame-wrap"><p class="chat-loading" role="status">{ko?'상담창을 연결하고 있습니다…':'Connecting to your consultation…'}</p><iframe id="dal-chat-frame" title={ko?'강림 PD 상담 대화':'Consultation conversation'} referrerpolicy="strict-origin" allow="clipboard-write" hidden></iframe></div>
+<dialog id="dal-chat-panel" class="chat-panel" aria-label={ko?'DAL Lab 라이브 상담':'DAL Lab live consultation'}>
+ <header class="chat-panel-head"><div><strong>{ko?'DAL Lab과 대화':'Chat with DAL Lab'}</strong><small>{ko?'NFN · 오전 9시~오후 9시 (한국 시간)':'NFN · 09:00–21:00 KST'}</small></div><button type="button" data-chat-close aria-label={ko?'상담창 접기':'Minimize consultation'} title={ko?'접어도 대화는 유지됩니다':'Your conversation is kept'}>−</button></header>
+ <div class="chat-frame-wrap"><p class="chat-loading" role="status">{ko?'상담창을 연결하고 있습니다…':'Connecting to your consultation…'}</p><iframe id="dal-chat-frame" title={ko?'DAL Lab 상담 대화':'Consultation conversation'} referrerpolicy="strict-origin" allow="clipboard-write" hidden></iframe></div>
  <div class="chat-help" hidden><p>{ko?'연결이 지연되고 있습니다. 다시 연결해보세요.':'The connection is taking longer than expected. Please retry.'}</p><button type="button" data-chat-retry>{ko?'다시 연결':'Retry connection'}</button><a href="mailto:now@nfn.co.kr">now@nfn.co.kr</a></div>
 </dialog>
 <script>
